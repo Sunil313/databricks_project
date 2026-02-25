@@ -1,0 +1,8 @@
+
+datasets:
+  delays_csv: /databricks-datasets/flights/departuredelays.csv
+  airports_tsv: /databricks-datasets/flights/airport-codes-na.txt
+delta:
+  bronze_dbfs: dbfs:/tmp/delta/bronze
+  silver_dbfs: dbfs:/tmp/delta/silver
+  gold_dbfs: dbfs:/tmp/delta/gold
